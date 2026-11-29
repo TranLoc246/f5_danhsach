@@ -1,17 +1,15 @@
-# f5_danhsach
+###Lab F5 - Ứng dụng Danh bạ
 
-A new Flutter project.
+Bài thực hành lập trình giao diện danh sách và lưới trong Flutter.
 
-## Getting Started
+Chức năng chính
 
-This project is a starting point for a Flutter application.
+Hiển thị danh bạ dưới dạng danh sách.
 
-A few resources to get you started if this is your first Flutter project:
+Chuyển đổi sang giao diện dạng lưới.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Xem thông tin chi tiết từng liên hệ (ảnh đại diện, tên, số điện thoại).
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Thêm liên hệ mới.
+
+Vuốt sang ngang để xóa liên hệ.
